@@ -169,7 +169,7 @@ printf 'Rol de Lambda: %s\n' "$LAMBDA_ROLE_ARN"
 Si el laboratorio deniega `iam:GetRole`, usa el ARN completo de `LabRole` de tu cuenta que te facilite el profesor. Sustituye el texto de ejemplo por ese ARN antes de ejecutar la línea.
 
 ```bash
-LAMBDA_ROLE_ARN='PEGA_AQUI_EL_ARN_DE_LABROLE'
+LAMBDA_ROLE_ARN='arn:aws:iam::428602329094:role/LabRole'
 ```
 
 **Antes de desplegar**, comprueba que el ARN empieza por `arn:aws:iam::` y termina en `:role/LabRole`. En esa misma terminal, exporta el rol y ejecuta el despliegue.

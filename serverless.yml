@@ -5,7 +5,7 @@ provider:
   name: aws
   runtime: nodejs22.x
   region: ${env:AWS_REGION}
-  stage: ${env:FCI_EQUIPO}
+  stage: ${env:TALLER_EQUIPO}
   iam:
     role: ${env:LAMBDA_ROLE_ARN}
   environment:
@@ -15,6 +15,10 @@ provider:
       Ref: FestivalCheckInInscripciones
     FCI_TABLA_USUARIOS:
       Ref: FestivalCheckInUsuarios
+    FCI_TABLA_ARTICULOS:
+      Ref: ARTICULOS_examen-ch16-20261203
+    FCI_TABLA_INCIDENCIAS:
+      Ref: INCIDENCIAS_examen-ch16-20261203
   httpApi:
     payload: '2.0'
     cors:
